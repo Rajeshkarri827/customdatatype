@@ -1,0 +1,25 @@
+<mvc:View
+    controllerName="naruto.customdatatype.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="Custom Data Type Example">
+        <content>
+            <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+
+                <Label id="_IDGenLabel" text="Enter Age (18–60)" />
+
+                <Input id="_IDGenInput"
+                    value="{
+                        path: '/age',
+                        type: 'naruto.customdatatype.model.AgeType'
+                    }"
+                    width="200px" />
+
+                <Text id="_IDGenText1" text="Enter valid age" />
+
+            </VBox>
+        </content>
+    </Page>
+
+</mvc:View>
